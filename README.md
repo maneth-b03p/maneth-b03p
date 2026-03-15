@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Maneth Perera
 
-<!--
-**maneth-b03p/maneth-b03p** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronic and Telecommunication Engineering Undergraduate at University of Moratuwa  
+Interested in Mathematics, Signal Processing, Machine Learning.
 
-Here are some ideas to get you started:
+## Current Interests
+- Signal Processing
+- Machine Learning
+- RF and Communication Systems
+- Hardware Acceleration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- Communication System Design using Software Design Radio
+- OBD-II Data Extraction Tool and Data Analysis using Raspberry Pi (Ongoing)
+- Animal Re-Identification ML Model (Ongoing)
+- Analog Guitar Signal Processing Console
+- R.A.C.K. Automatic Rain Detection Covering System for Clothes
+
+## Currently Learning
+- Digital Design and FPGA
+- Modern Tools for Image Processing and Audio Processing
+- Advanced Signal Processing
