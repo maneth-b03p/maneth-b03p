@@ -10,10 +10,10 @@ Interested in Mathematics, Signal Processing, Machine Learning.
 - Hardware Acceleration
 
 ## Projects
-- Object Detection using FMCW Radar (Ongoing)
+- Distance and Velocity Estimation using FMCW Radar at 5.8 GHz
 - Communication System Design using Software Design Radio
 - OBD-II Data Extraction Tool and Data Analysis using Raspberry Pi (Ongoing)
-- Task-Driven Object Detection using MobileNetv3 (Ongoing)
+- Task-Driven Object Detection using MobileNetv3
 - Analog Guitar Signal Processing Console
 - R.A.C.K. Automatic Rain Detection Covering System for Clothes
 
