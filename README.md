@@ -10,7 +10,7 @@ Interested in Mathematics, Signal Processing, Machine Learning.
 - Hardware Acceleration
 
 ## Projects
-- Distance and Velocity Estimation using FMCW Radar at 5.8 GHz
+- [Distance and Velocity Estimation using FMCW Radar at 5.8 GHz](https://github.com/maneth-b03p/FMCWRadar)
 - Communication System Design using Software Design Radio
 - OBD-II Data Extraction Tool and Data Analysis using Raspberry Pi (Ongoing)
 - Task-Driven Object Detection using MobileNetv3
